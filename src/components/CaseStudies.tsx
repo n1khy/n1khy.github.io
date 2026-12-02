@@ -27,7 +27,7 @@ const PROJECTS: Project[] = [
     techStack: ['WebGL', 'Three.js', 'GLSL Shaders', 'Inverse Kinematics', 'TypeScript'],
     icon: Sparkles,
     accentColor: '#00F0FF',
-    link: 'https://github.com/nff747',
+    link: 'https://github.com/n1khy',
   },
   {
     id: 'vram-pager',
@@ -39,7 +39,7 @@ const PROJECTS: Project[] = [
     techStack: ['WebGPU', 'VRAM Paging', 'Ring Buffers', 'mapAsync', 'WASM'],
     icon: Cpu,
     accentColor: '#FF0055',
-    link: 'https://github.com/nff747/webgpu-vram-pager',
+    link: 'https://github.com/n1khy/webgpu-vram-pager',
   },
   {
     id: 'splat-bvh',
@@ -51,7 +51,7 @@ const PROJECTS: Project[] = [
     techStack: ['WebGPU', 'WGSL Compute', 'Morton Z-Curve', 'Parallel Radix Sort', 'Linear BVH'],
     icon: Layers,
     accentColor: '#39d353',
-    link: 'https://github.com/nff747/splat-bvh-core',
+    link: 'https://github.com/n1khy/splat-bvh-core',
   },
 ];
 

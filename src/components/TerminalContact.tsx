@@ -54,7 +54,7 @@ export function TerminalContact() {
           <form onSubmit={handleSubmit} className="relative flex items-center">
             {/* Terminal Prompt Prefix */}
             <span className="text-neon-crimson font-bold select-none mr-3">
-              guest@nff747:~$
+              guest@n1khy:~$
             </span>
             <span className="text-slate-500 hidden sm:inline mr-2">connect --email</span>
 

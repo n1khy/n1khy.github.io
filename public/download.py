@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-🚀 nff747 Open-Source Ecosystem Universal Downloader (Python 3)
+🚀 n1khy Open-Source Ecosystem Universal Downloader (Python 3)
 Cross-platform 1-click downloader for Windows, macOS, and Linux.
 No third-party packages required (pure Python standard library).
 
-Website: https://nff747.github.io/download
-GitHub:  https://github.com/nff747
+Website: https://n1khy.github.io/download
+GitHub:  https://github.com/n1khy
 """
 
 import sys
@@ -90,12 +90,12 @@ BANNER = r"""
 """
 
 def download_and_extract_zip(repo_name: str, target_dir: str):
-    url = f"https://github.com/nff747/{repo_name}/archive/refs/heads/main.zip"
+    url = f"https://github.com/n1khy/{repo_name}/archive/refs/heads/main.zip"
     dest_dir = os.path.join(target_dir, repo_name)
     zip_path = os.path.join(target_dir, f"{repo_name}.zip")
     
     print(f"⬇ Downloading {repo_name}...")
-    headers = {"User-Agent": "nff747-downloader/1.0"}
+    headers = {"User-Agent": "n1khy-downloader/1.0"}
     req = urllib.request.Request(url, headers=headers)
     
     with urllib.request.urlopen(req) as response, open(zip_path, 'wb') as out_file:
@@ -118,7 +118,7 @@ def download_and_extract_zip(repo_name: str, target_dir: str):
     return dest_dir
 
 def clone_repo(repo_name: str, target_dir: str):
-    url = f"https://github.com/nff747/{repo_name}.git"
+    url = f"https://github.com/n1khy/{repo_name}.git"
     dest_dir = os.path.join(target_dir, repo_name)
     print(f"⬇ Cloning {repo_name} with Git...")
     if os.path.exists(dest_dir):
@@ -132,7 +132,7 @@ def main():
     print("✔ All 10 projects are 100% Free & Open Source (Commercial Apache License 2.0)")
     print("✔ Compatible with Windows, macOS, and Linux\n")
     
-    target_dir = os.path.abspath("./nff747-ecosystem")
+    target_dir = os.path.abspath("./n1khy-ecosystem")
     os.makedirs(target_dir, exist_ok=True)
     
     print("Choose download option:")
@@ -181,8 +181,8 @@ def main():
     print("\n" + "=" * 65)
     print("🎉 All selected projects downloaded successfully!")
     print(f"📂 Saved to: {target_dir}")
-    print("🌐 Web Hub:  https://nff747.github.io/download")
-    print("📜 License:  MIT (Free for commercial use with visible nff747 credit)")
+    print("🌐 Web Hub:  https://n1khy.github.io/download")
+    print("📜 License:  MIT (Free for commercial use with visible n1khy credit)")
     print("=" * 65 + "\n")
 
 if __name__ == "__main__":

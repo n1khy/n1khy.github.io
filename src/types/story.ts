@@ -22,9 +22,9 @@ export const STORY_BEATS: DialogueBeat[] = [
   {
     id: 'intro_01',
     chapter: 'prologue',
-    speaker: 'iKi // VIRTUAL CORE',
+    speaker: 'n1khy // VIRTUAL CORE',
     title: 'ACT I // THE ENCOUNTER',
-    text: "Welcome to my digital runtime. I'm iKi — WebGL Performance Architect & Systems Engineer. I bridge complex GPU compute with zero-waste web experiences.",
+    text: "Welcome to my digital runtime. I'm n1khy — WebGL Performance Architect & Systems Engineer. I bridge complex GPU compute with zero-waste web experiences.",
     mood: 'curious',
     cameraOffset: [0, 0.05, 0.72],
     characterLookAtOffset: [0, 0],
@@ -36,7 +36,7 @@ export const STORY_BEATS: DialogueBeat[] = [
   {
     id: 'philo_02',
     chapter: 'philosophy',
-    speaker: 'iKi // VIRTUAL CORE',
+    speaker: 'n1khy // VIRTUAL CORE',
     title: 'ACT II // ZERO-WASTE COMPUTE',
     text: "My engineering rule: Zero GC pauses, 60 FPS locked frame budgets, and maximum memory yield. Every shader and buffer is tuned down to the register.",
     mood: 'focused',
@@ -51,7 +51,7 @@ export const STORY_BEATS: DialogueBeat[] = [
   {
     id: 'vault_03',
     chapter: 'vault',
-    speaker: 'iKi // VIRTUAL CORE',
+    speaker: 'n1khy // VIRTUAL CORE',
     title: 'ACT III // THE PROJECT VAULT',
     text: "Here lie the breakthroughs: One-sweep GPU Radix Sorts in WGSL, zero-copy VRAM paging, and WebGPU compute pipelines. Click any artifact to inspect the architecture.",
     mood: 'proud',
@@ -66,7 +66,7 @@ export const STORY_BEATS: DialogueBeat[] = [
   {
     id: 'uplink_04',
     chapter: 'uplink',
-    speaker: 'iKi // VIRTUAL CORE',
+    speaker: 'n1khy // VIRTUAL CORE',
     title: 'ACT IV // SECURE UPLINK',
     text: "Ready to engineer the next generation of spatial computing or WebGPU infrastructure? Transmit a packet directly to my terminal below.",
     mood: 'playful',

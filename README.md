@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌐 nff747.github.io
+# 🌐 n1khy.github.io
 ### Cyberpunk 3D Spatial Developer Portfolio & Interactive WebGL Experience
 
 [![License: MIT](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)](LICENSE)
@@ -10,7 +10,7 @@
 
 *An interactive, hardware-accelerated 3D developer portfolio featuring cyberpunk holographic HUDs, spatial audio, and interactive case study terminals.*
 
-[👉 View Live Portfolio](https://nff747.github.io)
+[👉 View Live Portfolio](https://n1khy.github.io)
 
 </div>
 
@@ -32,7 +32,7 @@
 - **3D Engine**: Three.js, React Three Fiber (R3F), `@react-three/drei`
 - **Animation**: Framer Motion
 - **Styling**: Tailwind CSS
-- **Deployment**: GitHub Pages (`nff747.github.io`)
+- **Deployment**: GitHub Pages (`n1khy.github.io`)
 
 ---
 
@@ -40,8 +40,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/nff747/nff747.github.io.git
-cd nff747.github.io
+git clone https://github.com/n1khy/n1khy.github.io.git
+cd n1khy.github.io
 
 # Install dependencies
 npm install
@@ -57,4 +57,4 @@ npm run build
 
 ## 📄 License
 
-MIT © [nff747](https://github.com/nff747)
+MIT © [n1khy](https://github.com/n1khy)

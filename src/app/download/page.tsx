@@ -51,8 +51,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install hyper-splat-engine && npm test',
     fileTree: ['src/core/SplatScene.ts', 'src/core/VRAMVirtualizer.ts', 'src/shaders/splatBillboard.wgsl.ts', 'src/algorithms/radixSort.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'gaussian-splatting', 'radix-sort', 'vram-virtualizer', '3d-graphics', 'real-time'],
-    githubUrl: 'https://github.com/nff747/hyper-splat-engine',
-    zipUrl: 'https://github.com/nff747/hyper-splat-engine/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/hyper-splat-engine',
+    zipUrl: 'https://github.com/n1khy/hyper-splat-engine/archive/refs/heads/main.zip',
     accent: '#00f0ff',
     releaseDate: '2026-10-26',
     lastUpdated: '2026-11-01'
@@ -75,8 +75,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/CloudRenderer.ts', 'src/shaders/cloudMarch.wgsl.ts', 'src/math/phase.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'volumetric-rendering', 'clouds', 'raymarching', 'atmosphere', 'threejs'],
-    githubUrl: 'https://github.com/nff747/volumetric-clouds-wgsl',
-    zipUrl: 'https://github.com/nff747/volumetric-clouds-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/volumetric-clouds-wgsl',
+    zipUrl: 'https://github.com/n1khy/volumetric-clouds-wgsl/archive/refs/heads/main.zip',
     accent: '#38bdf8',
     releaseDate: '2026-09-19',
     lastUpdated: '2026-11-01'
@@ -99,8 +99,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/OceanSimulator.ts', 'src/shaders/oceanSpectrum.wgsl.ts', 'src/shaders/oceanFft.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'ocean-simulation', 'fft', 'ifft', 'tessendorf', 'waves', 'threejs'],
-    githubUrl: 'https://github.com/nff747/ocean-fft-wgsl',
-    zipUrl: 'https://github.com/nff747/ocean-fft-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/ocean-fft-wgsl',
+    zipUrl: 'https://github.com/n1khy/ocean-fft-wgsl/archive/refs/heads/main.zip',
     accent: '#00f0ff',
     releaseDate: '2026-09-18',
     lastUpdated: '2026-11-01'
@@ -123,8 +123,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/SSSSPipeline.ts', 'src/shaders/separableSSSS.wgsl.ts', 'src/shaders/translucency.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'subsurface-scattering', 'ssss', 'skin-rendering', 'translucency', 'threejs'],
-    githubUrl: 'https://github.com/nff747/subsurface-scattering-wgsl',
-    zipUrl: 'https://github.com/nff747/subsurface-scattering-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/subsurface-scattering-wgsl',
+    zipUrl: 'https://github.com/n1khy/subsurface-scattering-wgsl/archive/refs/heads/main.zip',
     accent: '#38bdf8',
     releaseDate: '2026-09-18',
     lastUpdated: '2026-11-01'
@@ -147,8 +147,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/MarchingCubesExtractor.ts', 'src/shaders/marchingCubes.wgsl.ts', 'src/tables/marchingTables.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'marching-cubes', 'isosurface', 'metaballs', 'voxel', 'threejs', 'compute-shaders'],
-    githubUrl: 'https://github.com/nff747/marching-cubes-wgsl',
-    zipUrl: 'https://github.com/nff747/marching-cubes-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/marching-cubes-wgsl',
+    zipUrl: 'https://github.com/n1khy/marching-cubes-wgsl/archive/refs/heads/main.zip',
     accent: '#06b6d4',
     releaseDate: '2026-09-16',
     lastUpdated: '2026-11-01'
@@ -171,8 +171,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/CascadeOrchestrator.ts', 'src/shaders/cascadeRaymarch.wgsl.ts', 'src/shaders/cascadeMerge.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'radiance-cascades', 'global-illumination', 'light-transport', 'real-time-lighting'],
-    githubUrl: 'https://github.com/nff747/radiance-cascades-wgsl',
-    zipUrl: 'https://github.com/nff747/radiance-cascades-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/radiance-cascades-wgsl',
+    zipUrl: 'https://github.com/n1khy/radiance-cascades-wgsl/archive/refs/heads/main.zip',
     accent: '#00f0ff',
     releaseDate: '2026-09-15',
     lastUpdated: '2026-11-01'
@@ -195,8 +195,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/SDFRenderer.ts', 'src/shaders/sdfRaymarch.wgsl.ts', 'src/shaders/sdfOperators.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'sdf', 'signed-distance-field', 'raymarching', 'csg', 'ambient-occlusion'],
-    githubUrl: 'https://github.com/nff747/neural-sdf-wgsl',
-    zipUrl: 'https://github.com/nff747/neural-sdf-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/neural-sdf-wgsl',
+    zipUrl: 'https://github.com/n1khy/neural-sdf-wgsl/archive/refs/heads/main.zip',
     accent: '#ff007f',
     releaseDate: '2026-09-14',
     lastUpdated: '2026-11-01'
@@ -220,8 +220,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/ClothSimulation.ts', 'src/shaders/xpbdPredict.wgsl.ts', 'src/shaders/xpbdDistance.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'cloth-simulation', 'xpbd', 'physics-engine', 'threejs', 'soft-body'],
-    githubUrl: 'https://github.com/nff747/tensor-cloth-wgsl',
-    zipUrl: 'https://github.com/nff747/tensor-cloth-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/tensor-cloth-wgsl',
+    zipUrl: 'https://github.com/n1khy/tensor-cloth-wgsl/archive/refs/heads/main.zip',
     accent: '#00f0ff',
     releaseDate: '2026-09-13',
     lastUpdated: '2026-11-01'
@@ -245,8 +245,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npm test',
     fileTree: ['src/core/SynapseEngine.ts', 'src/core/TernaryTensor.ts', 'src/shaders/ternaryGemm.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'bitnet', 'ternary', 'quantization', 'gemm', 'matrix-multiplication', 'llm'],
-    githubUrl: 'https://github.com/nff747/synapse-quant',
-    zipUrl: 'https://github.com/nff747/synapse-quant/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/synapse-quant',
+    zipUrl: 'https://github.com/n1khy/synapse-quant/archive/refs/heads/main.zip',
     accent: '#38bdf8',
     releaseDate: '2026-09-12',
     lastUpdated: '2026-11-01'
@@ -270,8 +270,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npm test',
     fileTree: ['src/core/LuminaSimulator.ts', 'src/core/VolumetricRenderer.ts', 'src/shaders/advect.wgsl.ts', 'examples/index.html'],
     tags: ['webgpu', 'wgsl', 'fluid-dynamics', 'navier-stokes', 'volumetric-lighting', 'ray-marching'],
-    githubUrl: 'https://github.com/nff747/lumina-wgsl',
-    zipUrl: 'https://github.com/nff747/lumina-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/lumina-wgsl',
+    zipUrl: 'https://github.com/n1khy/lumina-wgsl/archive/refs/heads/main.zip',
     accent: '#06b6d4',
     releaseDate: '2026-09-11',
     lastUpdated: '2026-11-01'
@@ -295,8 +295,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/AutoRigger.ts', 'src/worker/rigWorker.ts', 'src/solvers/CCDIKSolver.ts', 'demo/index.html'],
     tags: ['threejs', 'onnx', 'webgl', 'web-worker', 'ik-solver', 'auto-rigging', 'animation'],
-    githubUrl: 'https://github.com/nff747/auto-rig-web',
-    zipUrl: 'https://github.com/nff747/auto-rig-web/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/auto-rig-web',
+    zipUrl: 'https://github.com/n1khy/auto-rig-web/archive/refs/heads/main.zip',
     accent: '#06b6d4',
     releaseDate: '2026-09-01',
     lastUpdated: '2026-11-01'
@@ -319,8 +319,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/BVHBuilder.ts', 'src/shaders/bvhBuild.wgsl.ts', 'src/shaders/radixSort.wgsl.ts', 'demo/index.html'],
     tags: ['webgpu', 'wgsl', 'gaussian-splatting', 'bvh', 'compute-shader', 'radix-sort'],
-    githubUrl: 'https://github.com/nff747/splat-bvh-core',
-    zipUrl: 'https://github.com/nff747/splat-bvh-core/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/splat-bvh-core',
+    zipUrl: 'https://github.com/n1khy/splat-bvh-core/archive/refs/heads/main.zip',
     accent: '#ec4899',
     releaseDate: '2026-09-02',
     lastUpdated: '2026-11-01'
@@ -343,8 +343,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npm test',
     fileTree: ['src/flash_attention.wgsl', 'src/index.ts', 'src/pipeline.ts', 'tests/kernel.test.ts'],
     tags: ['webgpu', 'wgsl', 'flash-attention', 'transformer', 'llm', 'deep-learning', 'parallel-compute'],
-    githubUrl: 'https://github.com/nff747/flash-attention-wgsl',
-    zipUrl: 'https://github.com/nff747/flash-attention-wgsl/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/flash-attention-wgsl',
+    zipUrl: 'https://github.com/n1khy/flash-attention-wgsl/archive/refs/heads/main.zip',
     accent: '#f59e0b',
     releaseDate: '2026-09-28',
     lastUpdated: '2026-11-01'
@@ -367,8 +367,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'cargo test --release',
     fileTree: ['src/memtable/skiplist.rs', 'src/wal/log_writer.rs', 'src/sstable/builder.rs', 'src/cluster/hash_ring.rs'],
     tags: ['rust', 'lsm-tree', 'lock-free', 'storage-engine', 'database', 'skiplist'],
-    githubUrl: 'https://github.com/nff747/helix-lsm',
-    zipUrl: 'https://github.com/nff747/helix-lsm/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/helix-lsm',
+    zipUrl: 'https://github.com/n1khy/helix-lsm/archive/refs/heads/main.zip',
     accent: '#ef4444',
     releaseDate: '2026-09-05',
     lastUpdated: '2026-11-01'
@@ -391,8 +391,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'pytest tests/',
     fileTree: ['swarm/manager.py', 'swarm/worker.py', 'swarm/critic.py', 'swarm/sandbox.py'],
     tags: ['python', 'ai-agents', 'actor-model', 'self-healing', 'sandbox', 'llm'],
-    githubUrl: 'https://github.com/nff747/swarm-refactor',
-    zipUrl: 'https://github.com/nff747/swarm-refactor/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/swarm-refactor',
+    zipUrl: 'https://github.com/n1khy/swarm-refactor/archive/refs/heads/main.zip',
     accent: '#a855f7',
     releaseDate: '2026-09-05',
     lastUpdated: '2026-11-01'
@@ -415,8 +415,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/NeuralTextureEngine.ts', 'src/core/WebGPUCapabilityProfiler.ts', 'src/ai/QuantizedModel.ts', 'demo/index.html'],
     tags: ['webgpu', 'super-resolution', 'threejs', 'textures', 'webgl2', 'shaders'],
-    githubUrl: 'https://github.com/nff747/neural-texture-engine',
-    zipUrl: 'https://github.com/nff747/neural-texture-engine/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/neural-texture-engine',
+    zipUrl: 'https://github.com/n1khy/neural-texture-engine/archive/refs/heads/main.zip',
     accent: '#ec4899',
     releaseDate: '2026-09-01',
     lastUpdated: '2026-11-01'
@@ -439,8 +439,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'cargo test && cargo run -- examples/collatz.nova',
     fileTree: ['src/lexer/mod.rs', 'src/parser/pratt.rs', 'src/emitter/wasm_encoder.rs', 'examples/collatz.nova'],
     tags: ['webassembly', 'compiler', 'rust', 'wasm', 'programming-language', 'ast'],
-    githubUrl: 'https://github.com/nff747/nova-wasm',
-    zipUrl: 'https://github.com/nff747/nova-wasm/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/nova-wasm',
+    zipUrl: 'https://github.com/n1khy/nova-wasm/archive/refs/heads/main.zip',
     accent: '#10b981',
     releaseDate: '2026-09-06',
     lastUpdated: '2026-11-01'
@@ -463,8 +463,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/VRAMPager.ts', 'src/core/RingBuffer.ts', 'src/core/MemoryBudget.ts', 'demo/index.html'],
     tags: ['webgpu', 'vram', 'ring-buffer', 'memory-management', 'browser-llm', 'streaming'],
-    githubUrl: 'https://github.com/nff747/webgpu-vram-pager',
-    zipUrl: 'https://github.com/nff747/webgpu-vram-pager/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/webgpu-vram-pager',
+    zipUrl: 'https://github.com/n1khy/webgpu-vram-pager/archive/refs/heads/main.zip',
     accent: '#6366f1',
     releaseDate: '2026-09-02',
     lastUpdated: '2026-11-01'
@@ -487,8 +487,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/SpatialEngine.ts', 'src/components/GlassPanel.tsx', 'src/a11y/PhantomDOM.ts', 'demo/index.html'],
     tags: ['webgl2', 'glassmorphism', 'spatial-ui', 'parallax', 'react', 'shaders'],
-    githubUrl: 'https://github.com/nff747/spatial-glass-ui',
-    zipUrl: 'https://github.com/nff747/spatial-glass-ui/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/spatial-glass-ui',
+    zipUrl: 'https://github.com/n1khy/spatial-glass-ui/archive/refs/heads/main.zip',
     accent: '#06b6d4',
     releaseDate: '2026-09-01',
     lastUpdated: '2026-11-01'
@@ -511,8 +511,8 @@ const PROJECTS: ProjectItem[] = [
     cliQuickstart: 'npm install && npx vitest run',
     fileTree: ['src/core/EdgeRouter.ts', 'src/models/EmbeddingPipeline.ts', 'src/cache/VectorCache.ts', 'examples/cli.ts'],
     tags: ['transformers', 'edge-ai', 'llm-routing', 'cost-optimizer', 'embeddings', 'quantized'],
-    githubUrl: 'https://github.com/nff747/edge-context-router',
-    zipUrl: 'https://github.com/nff747/edge-context-router/archive/refs/heads/main.zip',
+    githubUrl: 'https://github.com/n1khy/edge-context-router',
+    zipUrl: 'https://github.com/n1khy/edge-context-router/archive/refs/heads/main.zip',
     accent: '#8b5cf6',
     releaseDate: '2026-09-02',
     lastUpdated: '2026-11-01'
@@ -573,9 +573,9 @@ export default function DownloadHub() {
   const cyberAudio = useCyberAudio();
 
   const commands = {
-    bash: 'curl -sSL https://nff747.github.io/download.sh | bash',
-    python: 'curl -sSL https://nff747.github.io/download.py | python3',
-    batch: 'powershell -Command "irm https://nff747.github.io/download.ps1 | iex"'
+    bash: 'curl -sSL https://n1khy.github.io/download.sh | bash',
+    python: 'curl -sSL https://n1khy.github.io/download.py | python3',
+    batch: 'powershell -Command "irm https://n1khy.github.io/download.ps1 | iex"'
   };
 
   const handleCopy = () => {
@@ -675,7 +675,7 @@ export default function DownloadHub() {
               
               <div className="flex-1 min-w-[280px] max-w-xl flex items-center gap-2.5 px-4 py-2 rounded-lg bg-[#04070f] border border-white/10 text-slate-300">
                 <Lock className="w-3.5 h-3.5 text-emerald-400" />
-                <span className="text-white font-bold tracking-wide">nff747.github.io/download/</span>
+                <span className="text-white font-bold tracking-wide">n1khy.github.io/download/</span>
               </div>
 
               <div className="flex items-center flex-wrap gap-2.5">
@@ -690,7 +690,7 @@ export default function DownloadHub() {
                 </div>
 
                 <a
-                  href="https://github.com/nff747"
+                  href="https://github.com/n1khy"
                   target="_blank"
                   rel="noreferrer"
                   onClick={() => cyberAudio.playHoverBlip(1000)}
@@ -898,7 +898,7 @@ export default function DownloadHub() {
         <div className="h-16 bg-gradient-to-t from-[#090d16] to-[#141b2b] border-t-2 border-slate-700/80 px-8 flex items-center justify-between select-none">
           <div className="font-mono text-[10px] text-slate-400 font-bold uppercase tracking-wider flex items-center gap-2">
             <HardDrive className="w-4 h-4 text-cyan-400" />
-            <span>nff747 MAINFRAME V2.4 // HARDWARE BUS 100% OPERATIONAL</span>
+            <span>n1khy MAINFRAME V2.4 // HARDWARE BUS 100% OPERATIONAL</span>
           </div>
 
           {/* Realistic High-Tech Hardware Ports Bay */}
@@ -930,7 +930,7 @@ export default function DownloadHub() {
           </div>
 
           <div className="font-mono text-[10px] text-slate-500">
-            SYS-ID: NFF747-CORE
+            SYS-ID: n1khy-CORE
           </div>
         </div>
 

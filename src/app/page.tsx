@@ -59,7 +59,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: '10M+ Gaussians // 60 FPS Locked // Zero-GC Paging',
     description: 'Hardware-accelerated 3D Gaussian Splatting renderer in WebGPU/WGSL with EWA covariance projection, 16-bit 2-pass Radix sort, and LRU chunked VRAM virtualization for sub-millisecond frame dispatch.',
     techStack: ['WebGPU', 'WGSL Compute', '3D Gaussian Splatting', 'Radix Sort', 'VRAM Virtualizer', 'TypeScript'],
-    githubUrl: 'https://github.com/nff747/hyper-splat-engine',
+    githubUrl: 'https://github.com/n1khy/hyper-splat-engine',
     accent: '#00f0ff',
     category: 'WEBGPU_GRAPHICS',
     releaseDate: '2026-10-26',
@@ -72,7 +72,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: '1.2M+ IOPS // Zero-Mutex SkipList Ingestion',
     description: 'Kernel-grade distributed LSM-tree key-value database in Rust. Implements lock-free MemTable skip lists, group-commit crash-consistent WAL, and background multi-way leveled compaction with tombstone purging.',
     techStack: ['Rust', 'Lock-Free SkipList', 'WAL Group-Commit', 'Leveled Compaction', 'Bloom Filters', 'Consistent Hashing'],
-    githubUrl: 'https://github.com/nff747/helix-lsm',
+    githubUrl: 'https://github.com/n1khy/helix-lsm',
     accent: '#38bdf8',
     category: 'STORAGE',
     releaseDate: '2026-09-05',
@@ -85,7 +85,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: '89.3% Pass@3 SWE-bench // Zero-Lock Mailbox',
     description: 'Erlang-style Actor Model multi-agent cluster orchestrating autonomous Manager, Worker, and Critic agents. Executes unit tests in ephemeral sandboxes and iteratively self-corrects using AST skeletonization and runtime causality extraction.',
     techStack: ['Python 3.12', 'Actor Model', 'vLLM / Ollama', 'AST Skeletonization', 'Subprocess Sandbox', 'Pytest Reflection'],
-    githubUrl: 'https://github.com/nff747/swarm-refactor',
+    githubUrl: 'https://github.com/n1khy/swarm-refactor',
     accent: '#f59e0b',
     category: 'AI_SYSTEMS',
     releaseDate: '2026-09-05',
@@ -98,7 +98,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: '10M+ Gaussians // Sub-millisecond Indexing',
     description: 'Kernel-grade WebGPU spatial indexer utilizing custom WGSL compute shaders to make 10-million-point 3D Gaussian Splats instantly interactive in-browser with zero main-thread stall.',
     techStack: ['WebGPU', 'WGSL Compute', 'Morton Z-Curve', '1-Sweep Radix Sort', 'Linear BVH'],
-    githubUrl: 'https://github.com/nff747/splat-bvh-core',
+    githubUrl: 'https://github.com/n1khy/splat-bvh-core',
     accent: '#00e5ff',
     category: 'COMPUTE',
     releaseDate: '2026-09-02',
@@ -111,7 +111,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: 'Zero-GC Spike // 8B LLM Weight Streaming',
     description: 'Low-level memory management wrapper bypassing browser buffer allocation bottlenecks via mapAsync and ring-buffered staging for client-side local neural network inference.',
     techStack: ['WebGPU', 'VRAM Paging', 'Ring Buffers', 'mapAsync', 'WASM'],
-    githubUrl: 'https://github.com/nff747/webgpu-vram-pager',
+    githubUrl: 'https://github.com/n1khy/webgpu-vram-pager',
     accent: '#ff0055',
     category: 'MEMORY',
     releaseDate: '2026-09-02',
@@ -124,7 +124,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: 'Adaptive 16ms Frame Budget // Mobile Fallback',
     description: 'Dynamic GPU capability profiler that benchmarks client compute throughput and seamlessly falls back to WebGL2 shaders when frame times exceed 16ms budget.',
     techStack: ['WebGPU', 'WebGL2', 'Profiling', 'Compute Fallback', 'GLSL'],
-    githubUrl: 'https://github.com/nff747/neural-texture-engine',
+    githubUrl: 'https://github.com/n1khy/neural-texture-engine',
     accent: '#39d353',
     category: 'RUNTIME',
     releaseDate: '2026-09-01',
@@ -137,7 +137,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: 'Zero Main-Thread Blocking // Bi-Harmonic Mesh',
     description: 'Offloads neural skeleton extraction and bi-harmonic mesh skinning to a dedicated background Web Worker, using SharedArrayBuffers for zero-copy memory transfers.',
     techStack: ['Web Workers', 'SharedArrayBuffer', 'ONNX Runtime', 'Skeletal Rigging'],
-    githubUrl: 'https://github.com/nff747/auto-rig-web',
+    githubUrl: 'https://github.com/n1khy/auto-rig-web',
     accent: '#e0a82e',
     category: 'SKELETAL',
     releaseDate: '2026-09-01',
@@ -150,7 +150,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: 'WCAG AAA Compliant // 60 FPS WebGL Mirror',
     description: 'Bi-directional synchronization layer that dynamically projects 3D spatial canvas elements into an invisible, fully accessible Phantom DOM hierarchy for screen readers and search crawlers.',
     techStack: ['Phantom DOM', 'Three.js', 'a11y', 'Spatial Transforms', 'Matrix4'],
-    githubUrl: 'https://github.com/nff747/spatial-glass-ui',
+    githubUrl: 'https://github.com/n1khy/spatial-glass-ui',
     accent: '#a855f7',
     category: 'ACCESSIBILITY',
     releaseDate: '2026-09-01',
@@ -163,7 +163,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: '13.4M+ Ops/Sec // 0.04µs p50 // Zero GC Pauses',
     description: 'Ultra-low latency Redis-compatible caching server in Java using direct off-heap sun.misc.Unsafe memory management. Features single-threaded non-blocking Java NIO event loop and GC-bypassing linear probing hash tables.',
     techStack: ['Java 21+', 'sun.misc.Unsafe', 'Direct Memory', 'Java NIO Epoll', 'Zero-GC', 'RESP Protocol'],
-    githubUrl: 'https://github.com/nff747/aerocache',
+    githubUrl: 'https://github.com/n1khy/aerocache',
     accent: '#06b6d4',
     category: 'STORAGE_ENGINE',
     releaseDate: '2026-09-01',
@@ -176,7 +176,7 @@ const VAULT_PROJECTS: Project[] = [
     benchmark: '< 250µs Compilation // LLVM-Bypassing Binary Emitter',
     description: 'Statically typed systems language and Just-In-Time compiler in Rust emitting raw WebAssembly bytecode and WAT S-expressions without LLVM overhead. Features hardware-near linear memory intrinsics and seamless Next.js interoperability.',
     techStack: ['Rust', 'WebAssembly (Wasm)', 'Recursive Descent', 'Pratt Parser', 'Linear Memory', 'LEB128 Encoding'],
-    githubUrl: 'https://github.com/nff747/nova-wasm',
+    githubUrl: 'https://github.com/n1khy/nova-wasm',
     accent: '#ec4899',
     category: 'COMPILERS',
     releaseDate: '2026-09-06',
@@ -355,7 +355,7 @@ export default function Home() {
           { text: '  matrix           - Stream digital falling phosphor code', type: 'system' },
           { text: '  overload         - Toggle high-voltage cyber overdrive mode', type: 'system' },
           { text: '  ping             - Query real-time GPU frame budget and latency', type: 'system' },
-          { text: '  connect <email>  - Dispatch socket uplink to iKi', type: 'system' },
+          { text: '  connect <email>  - Dispatch socket uplink to n1khy', type: 'system' },
           { text: '  clear            - Clear terminal buffer', type: 'system' }
         );
         break;
@@ -427,7 +427,7 @@ export default function Home() {
           cyberAudio?.playHandshakeTone();
           newLogs.push(
             { text: `ENCRYPTING PAYLOAD // SENDING TLS 1.3 DISPATCH TO ${arg}...`, type: 'system' },
-            { text: 'HANDSHAKE COMPLETE [200 OK] // UPLINK ESTABLISHED WITH iKi', type: 'success' }
+            { text: 'HANDSHAKE COMPLETE [200 OK] // UPLINK ESTABLISHED WITH n1khy', type: 'success' }
           );
         }
         break;
@@ -437,7 +437,7 @@ export default function Home() {
       case 'hub':
         newLogs.push(
           { text: 'NAVIGATING TO OPEN-SOURCE ECOSYSTEM DOWNLOAD HUB...', type: 'system' },
-          { text: '1-CLICK ZIP DOWNLOADS & CLI >> https://nff747.github.io/download/', type: 'success' }
+          { text: '1-CLICK ZIP DOWNLOADS & CLI >> https://n1khy.github.io/download/', type: 'success' }
         );
         setTimeout(() => {
           window.location.href = '/download/';
@@ -490,7 +490,7 @@ export default function Home() {
             <span className={`w-2.5 h-2.5 rounded-full ${overloadMode ? 'bg-neon-crimson shadow-[0_0_12px_#ff0055]' : 'bg-neon-cyan shadow-[0_0_10px_#00e5ff]'} animate-pulse`} />
             <div className="flex flex-col">
               <span className="font-mono font-extrabold tracking-widest text-sm text-white uppercase flex items-center gap-1.5">
-                <ScrambleText text="iKi" />
+                <ScrambleText text="n1khy" />
                 <span className="text-slate-500 font-normal">{'//'}</span>
                 <span className={`text-[11px] font-semibold ${overloadMode ? 'text-neon-crimson' : 'text-neon-cyan'}`}>
                   {overloadMode ? 'OVERLOAD ACTIVE' : 'SYSTEM ONLINE'}
@@ -581,7 +581,7 @@ export default function Home() {
 
             {/* GitHub Profile Action */}
             <a
-              href="https://github.com/nff747"
+              href="https://github.com/n1khy"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => cyberAudio?.playHoverBlip(1500)}
@@ -627,7 +627,7 @@ export default function Home() {
                 </span>
               </h1>
               <p className="mt-1 text-xs font-mono text-slate-400">
-                iKi // WebGL & WebGPU Architect
+                n1khy // WebGL & WebGPU Architect
               </p>
             </div>
 
@@ -1032,7 +1032,7 @@ export default function Home() {
                   className="p-2.5 bg-slate-950/80 border-t border-white/[0.08] flex items-center gap-2"
                 >
                   <span className="text-neon-cyan font-bold font-mono text-[11px] select-none">
-                    iKi:~$
+                    n1khy:~$
                   </span>
                   <input
                     type="text"
@@ -1053,7 +1053,7 @@ export default function Home() {
                 </form>
 
                 <div className="px-3.5 py-1.5 bg-slate-950/60 border-t border-white/[0.04] flex items-center justify-between text-[9px] font-mono text-slate-500">
-                  <span>DISCORD // @iki.gpu</span>
+                  <span>DISCORD // @n1khy.gpu</span>
                   <span>TRY: &quot;emote nod&quot; OR &quot;matrix&quot;</span>
                 </div>
               </motion.div>
@@ -1072,7 +1072,7 @@ export default function Home() {
         </div>
         <div className="flex items-center gap-3">
           <span className="text-slate-600 hidden sm:inline">16.6ms FRAME TARGET</span>
-          <span>© 2026 iKi // WebGL Performance Architecture</span>
+          <span>© 2026 n1khy // WebGL Performance Architecture</span>
         </div>
       </footer>
     </main>
