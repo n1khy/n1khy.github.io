@@ -1,5 +1,5 @@
 /**
- * Error enumerations and diagnostic definitions for Nff747.Github.Io
+ * Error enumerations and diagnostic definitions for n1khy.Github.Io
  */
 
 export enum EngineErrorCode {

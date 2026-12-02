@@ -31,37 +31,37 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/splat-bvh-core">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nff747&repo=splat-bvh-core&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="splat-bvh-core"/>
+<a href="https://github.com/n1khy/splat-bvh-core">
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=n1khy&repo=splat-bvh-core&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="splat-bvh-core"/>
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/webgpu-vram-pager">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nff747&repo=webgpu-vram-pager&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="webgpu-vram-pager"/>
-</a>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/nff747/neural-texture-engine">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nff747&repo=neural-texture-engine&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="neural-texture-engine"/>
-</a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/nff747/auto-rig-web">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nff747&repo=auto-rig-web&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="auto-rig-web"/>
+<a href="https://github.com/n1khy/webgpu-vram-pager">
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=n1khy&repo=webgpu-vram-pager&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="webgpu-vram-pager"/>
 </a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/spatial-glass-ui">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nff747&repo=spatial-glass-ui&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="spatial-glass-ui"/>
+<a href="https://github.com/n1khy/neural-texture-engine">
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=n1khy&repo=neural-texture-engine&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="neural-texture-engine"/>
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/edge-context-router">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nff747&repo=edge-context-router&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="edge-context-router"/>
+<a href="https://github.com/n1khy/auto-rig-web">
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=n1khy&repo=auto-rig-web&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="auto-rig-web"/>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/n1khy/spatial-glass-ui">
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=n1khy&repo=spatial-glass-ui&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="spatial-glass-ui"/>
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/n1khy/edge-context-router">
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=n1khy&repo=edge-context-router&theme=radical&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9" alt="edge-context-router"/>
 </a>
 </td>
 </tr>
@@ -103,15 +103,15 @@
 <table>
 <tr>
 <td align="center" width="50%">
-  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nff747&show_icons=true&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9&ring_color=FF0055" alt="GitHub Stats"/>
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=n1khy&show_icons=true&hide_border=true&bg_color=05080D&title_color=FF0055&icon_color=FF0055&text_color=c9d1d9&ring_color=FF0055" alt="GitHub Stats"/>
 </td>
 <td align="center" width="50%">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=nff747&theme=radical&hide_border=true&background=05080D&stroke=FF005530&ring=FF0055&fire=FF0055&currStreakLabel=FF0055&sideLabels=c9d1d9&dates=5c6370&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak Stats"/>
+  <img width="100%" src="https://streak-stats.demolab.com/?user=n1khy&theme=radical&hide_border=true&background=05080D&stroke=FF005530&ring=FF0055&fire=FF0055&currStreakLabel=FF0055&sideLabels=c9d1d9&dates=5c6370&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak Stats"/>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-  <img width="55%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nff747&layout=compact&hide_border=true&bg_color=05080D&title_color=FF0055&text_color=c9d1d9" alt="Top Languages"/>
+  <img width="55%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=n1khy&layout=compact&hide_border=true&bg_color=05080D&title_color=FF0055&text_color=c9d1d9" alt="Top Languages"/>
 </td>
 </tr>
 </table>
@@ -138,7 +138,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=nff747&style=for-the-badge&color=FF0055&label=SIGNAL+INTERCEPTS" alt="Visitor Counter"/>
+<img src="https://komarev.com/ghpvc/?username=n1khy&style=for-the-badge&color=FF0055&label=SIGNAL+INTERCEPTS" alt="Visitor Counter"/>
 
 <br><br>
 
@@ -148,4 +148,4 @@
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*

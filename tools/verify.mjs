@@ -1,5 +1,5 @@
 /**
- * Deterministic Local Verification Suite for Nff747.Github.Io
+ * Deterministic Local Verification Suite for n1khy.Github.Io
  * Executes all test fixtures and assertions with zero external runner dependencies.
  * Run via: node tools/verify.mjs
  */
@@ -8,7 +8,7 @@ import { readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 
-console.log('\x1b[1m=== [Nff747.Github.Io] Local Verification Suite ===\x1b[0m\n');
+console.log('\x1b[1m=== [n1khy.Github.Io] Local Verification Suite ===\x1b[0m\n');
 
 const testsDir = join(process.cwd(), 'tests');
 let passed = 0;

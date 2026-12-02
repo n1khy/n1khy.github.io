@@ -1,4 +1,4 @@
-# Technical Roadmap & Milestones // Nff747.Github.Io
+# Technical Roadmap & Milestones // n1khy.Github.Io
 
 - [x] **Phase 1: Core Engine & Deterministic Invariants**
 - [x] **Phase 2: L1 Cacheline 64-Byte Alignment**

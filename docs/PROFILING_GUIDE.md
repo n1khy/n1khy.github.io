@@ -1,4 +1,4 @@
-# Hardware Profiling Guide // Nff747.Github.Io
+# Hardware Profiling Guide // n1khy.Github.Io
 
 ## Linux `perf` Hardware Counters
 Measure exact CPU cachelines and instruction efficiency:

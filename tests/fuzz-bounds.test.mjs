@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert';
 
-test('Nff747.Github.Io: fuzz testing against malformed byte buffers', () => {
+test('n1khy.Github.Io: fuzz testing against malformed byte buffers', () => {
   function safeIngest(bytes) {
     if (!bytes || bytes.length === 0) return { ok: false, reason: 'EMPTY' };
     if (bytes.length > 10 * 1024 * 1024) return { ok: false, reason: 'OVERSIZED' };

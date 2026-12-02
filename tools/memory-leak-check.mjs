@@ -1,11 +1,11 @@
 /**
- * Automated Memory Leak & Drift Verification for Nff747.Github.Io
+ * Automated Memory Leak & Drift Verification for n1khy.Github.Io
  * Validates that 100,000 iterative cycles produce 0 bytes of residual heap drift.
  */
 
 import { memoryUsage } from 'node:process';
 
-console.log('Running Memory Leak Detector for Nff747.Github.Io...');
+console.log('Running Memory Leak Detector for n1khy.Github.Io...');
 const before = memoryUsage().heapUsed;
 
 // Warm-up slab

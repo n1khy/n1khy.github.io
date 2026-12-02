@@ -1,4 +1,4 @@
-# Error Taxonomy & Failure Mode Mitigations // Nff747.Github.Io
+# Error Taxonomy & Failure Mode Mitigations // n1khy.Github.Io
 
 ## 1. Known Failure States & Graceful Degradation
 

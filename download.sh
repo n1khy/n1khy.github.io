@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# 🚀 nff747 Open-Source Ecosystem Universal Downloader
+# 🚀 n1khy Open-Source Ecosystem Universal Downloader
 # Easy one-click project download script for developers and non-coders alike.
-# Website: https://nff747.github.io/download
-# GitHub:  https://github.com/nff747
+# Website: https://n1khy.github.io/download
+# GitHub:  https://github.com/n1khy
 # ==============================================================================
 
 set -e
@@ -58,14 +58,14 @@ else
   exit 1
 fi
 
-TARGET_DIR="${1:-./nff747-ecosystem}"
+TARGET_DIR="${1:-./n1khy-ecosystem}"
 mkdir -p "$TARGET_DIR"
 
 download_repo_zip() {
   local repo_name="$1"
   local dest_dir="$TARGET_DIR/$repo_name"
   local zip_file="$TARGET_DIR/${repo_name}.zip"
-  local url="https://github.com/nff747/${repo_name}/archive/refs/heads/main.zip"
+  local url="https://github.com/n1khy/${repo_name}/archive/refs/heads/main.zip"
 
   echo -e "${C_CYAN}⬇ Downloading ${C_BOLD}${repo_name}${C_RESET}${C_CYAN}...${C_RESET}"
   
@@ -95,7 +95,7 @@ download_repo_zip() {
 clone_repo_git() {
   local repo_name="$1"
   local dest_dir="$TARGET_DIR/$repo_name"
-  local url="https://github.com/nff747/${repo_name}.git"
+  local url="https://github.com/n1khy/${repo_name}.git"
 
   echo -e "${C_CYAN}⬇ Cloning ${C_BOLD}${repo_name}${C_RESET}${C_CYAN} with Git...${C_RESET}"
   rm -rf "$dest_dir"
@@ -170,6 +170,6 @@ esac
 echo -e "${C_GREEN}${C_BOLD}================================================================${C_RESET}"
 echo -e "${C_GREEN}${C_BOLD}🎉 All downloads completed successfully!${C_RESET}"
 echo -e "${C_BOLD}📂 Location:${C_RESET} $(cd "$TARGET_DIR" 2>/dev/null && pwd || echo "$TARGET_DIR")"
-echo -e "${C_CYAN}🌐 Web Hub:${C_RESET}  https://nff747.github.io/download"
-echo -e "${C_YELLOW}📜 License:${C_RESET}  MIT (Free for commercial use with visible nff747 attribution)"
+echo -e "${C_CYAN}🌐 Web Hub:${C_RESET}  https://n1khy.github.io/download"
+echo -e "${C_YELLOW}📜 License:${C_RESET}  MIT (Free for commercial use with visible n1khy attribution)"
 echo -e "${C_GREEN}${C_BOLD}================================================================${C_RESET}\n"

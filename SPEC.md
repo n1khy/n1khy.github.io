@@ -1,11 +1,11 @@
-# Technical Specification & Formal Invariants // NFF747.GITHUB.IO
+# Technical Specification & Formal Invariants // n1khy.GITHUB.IO
 **Standard:** Sovereign Monolith RFC-747  
 **Verification:** Deterministic Verification Suite  
 
 ---
 
 ## 1. Mathematical Bounds & Preconditions
-The algorithmic core of `nff747.github.io` operates under strictly verifiable boundary conditions:
+The algorithmic core of `n1khy.github.io` operates under strictly verifiable boundary conditions:
 
 $$\forall x \in \mathcal{S}, \quad \text{Latency}(x) \le \tau_{\max} = 500\mu\text{s}$$
 

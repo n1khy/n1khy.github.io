@@ -1,4 +1,4 @@
-# Engineering Audit & Invariant Checklist // Nff747.Github.Io
+# Engineering Audit & Invariant Checklist // n1khy.Github.Io
 
 - [x] **No False Sharing:** Structs padded to 64-byte L1 cacheline boundaries.
 - [x] **Zero Steady-State Heap Drift:** Reuses pre-warmed slabs during hot loops.

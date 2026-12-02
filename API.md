@@ -1,14 +1,14 @@
-# API Reference & Developer Integration // NFF747.GITHUB.IO
+# API Reference & Developer Integration // n1khy.GITHUB.IO
 **Language:** Native / WebGPU / TypeScript / Rust  
 **Stability:** Tier-1 Sovereign LTS  
 
 ---
 
 ## 1. Client Ergonomics & Minimal Boilerplate
-Initialize and execute `nff747.github.io` with minimal integration friction:
+Initialize and execute `n1khy.github.io` with minimal integration friction:
 
 ```typescript
-import { Engine } from 'nff747.github.io';
+import { Engine } from 'n1khy.github.io';
 
 // Initialize context with zero-copy shared buffers
 const runtime = await Engine.initialize({

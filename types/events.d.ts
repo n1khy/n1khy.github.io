@@ -1,5 +1,5 @@
 /**
- * Event and telemetry types for Nff747.Github.Io
+ * Event and telemetry types for n1khy.Github.Io
  */
 
 export type TelemetrySeverity = 'info' | 'warn' | 'error' | 'fatal';

@@ -1,6 +1,6 @@
 /**
- * Type declarations for Nff747.Github.Io
- * Author: nff747 <nff747@users.noreply.github.com>
+ * Type declarations for n1khy.Github.Io
+ * Author: n1khy <n1khy@users.noreply.github.com>
  * License: Apache-2.0
  */
 

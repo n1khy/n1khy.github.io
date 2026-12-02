@@ -1,12 +1,12 @@
-# System Architecture // NFF747.GITHUB.IO
+# System Architecture // n1khy.GITHUB.IO
 ### High-Performance Hardware Alignment & Zero-Allocation Topology
-**Maintainer:** `nff747 <nff747@users.noreply.github.com>`  
+**Maintainer:** `n1khy <n1khy@users.noreply.github.com>`  
 **Domain:** Applied Systems & Graphics Engineering  
 
 ---
 
 ## 1. Core Dataflow Pipeline
-`nff747.github.io` enforces deterministic, mechanical sympathy with modern multi-core microarchitectures, GPU unified memory architectures (UMA), and high-frequency edge execution runtimes:
+`n1khy.github.io` enforces deterministic, mechanical sympathy with modern multi-core microarchitectures, GPU unified memory architectures (UMA), and high-frequency edge execution runtimes:
 
 ```
 ┌────────────────────────┐      ┌──────────────────────────┐      ┌─────────────────────────┐

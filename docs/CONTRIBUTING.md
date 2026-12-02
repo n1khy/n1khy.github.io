@@ -1,10 +1,10 @@
-# Contributing Guidelines // Nff747.Github.Io
-Thank you for your interest in improving `nff747.github.io`.
+# Contributing Guidelines // n1khy.Github.Io
+Thank you for your interest in improving `n1khy.github.io`.
 
 ## Engineering Invariants
 1. **Zero Heap Drift:** Hot-loop routines must reuse pre-allocated array buffers and scratch slabs.
 2. **Determinism:** Tests must pass reproducibly across POSIX and macOS environments.
-3. **Attribution:** Preserve all Apache-2.0 author declarations naming `nff747`.
+3. **Attribution:** Preserve all Apache-2.0 author declarations naming `n1khy`.
 
 ## PR Verification Workflow
 ```bash

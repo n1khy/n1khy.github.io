@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert';
 
-test('Nff747.Github.Io: boot, hot-loop execution, and graceful teardown', () => {
+test('n1khy.Github.Io: boot, hot-loop execution, and graceful teardown', () => {
   let state = 'UNINITIALIZED';
   function boot() { state = 'READY'; }
   function run() { if (state !== 'READY') throw new Error('Not ready'); return true; }

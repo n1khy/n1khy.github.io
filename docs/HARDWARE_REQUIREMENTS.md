@@ -1,4 +1,4 @@
-# Hardware & Platform Matrix // Nff747.Github.Io
+# Hardware & Platform Matrix // n1khy.Github.Io
 
 ## Recommended Production Targets
 - **Graphics Pipeline:** WebGPU-compliant browser (Chrome 128+, Edge 128+, Safari 18+ on macOS Sonoma/Sequoia).

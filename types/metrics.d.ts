@@ -1,5 +1,5 @@
 /**
- * Operational telemetry and hardware counters for Nff747.Github.Io
+ * Operational telemetry and hardware counters for n1khy.Github.Io
  */
 
 export interface HardwareMetrics {

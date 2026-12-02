@@ -1,5 +1,5 @@
 /**
- * Memory buffer and ring structures for Nff747.Github.Io
+ * Memory buffer and ring structures for n1khy.Github.Io
  */
 
 export interface MemorySlabDescriptor {

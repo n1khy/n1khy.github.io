@@ -1,13 +1,13 @@
-# Production Deployment & Embed Guide // Nff747.Github.Io
+# Production Deployment & Embed Guide // n1khy.Github.Io
 
 ## 1. Browser Native & Web Worker Environment
 Install via your preferred package manager:
 ```bash
-npm install nff747.github.io
+npm install n1khy.github.io
 ```
 
 ```javascript
-import { EngineContext } from 'nff747.github.io';
+import { EngineContext } from 'n1khy.github.io';
 
 const engine = new EngineContext({
   arenaSize: 32 * 1024 * 1024,

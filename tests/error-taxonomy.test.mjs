@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert';
 
-test('Nff747.Github.Io: structured error code mapping', () => {
+test('n1khy.Github.Io: structured error code mapping', () => {
   const ERROR_CODES = {
     ERR_INVALID_BUFFER: 0x101,
     ERR_OUT_OF_BOUNDS: 0x102,

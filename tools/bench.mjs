@@ -1,5 +1,5 @@
 /**
- * Hardware Micro-Benchmark Runner for Nff747.Github.Io
+ * Hardware Micro-Benchmark Runner for n1khy.Github.Io
  * Measures P50/P99 latency and sustained throughput.
  * Run via: node tools/bench.mjs
  */
@@ -8,7 +8,7 @@ import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 
-console.log('\x1b[1m=== [Nff747.Github.Io] Hardware Micro-Benchmark Suite ===\x1b[0m\n');
+console.log('\x1b[1m=== [n1khy.Github.Io] Hardware Micro-Benchmark Suite ===\x1b[0m\n');
 
 const benchDir = join(process.cwd(), 'benchmarks');
 try {

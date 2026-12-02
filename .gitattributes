@@ -1,4 +1,4 @@
-# Standardize line endings and binary handling for nff747.github.io
+# Standardize line endings and binary handling for n1khy.github.io
 * text=auto eol=lf
 *.png binary
 *.jpg binary

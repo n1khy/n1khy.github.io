@@ -1,7 +1,7 @@
-# Offline & Air-Gapped Integration // Nff747.Github.Io
+# Offline & Air-Gapped Integration // n1khy.Github.Io
 
 ## Zero Network Dependency Architecture
-`nff747.github.io` is fully autonomous and can be integrated into air-gapped, zero-trust infrastructure environments:
+`n1khy.github.io` is fully autonomous and can be integrated into air-gapped, zero-trust infrastructure environments:
 
 1. **Self-Contained:** Zero runtime CDN calls, unauthenticated telemetry pings, or external API requirements.
 2. **Deterministic Build:** Standard Node.js / Rust native compilation with vendored or strictly pinned lockfiles.

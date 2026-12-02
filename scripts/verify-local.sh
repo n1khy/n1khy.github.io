@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Local verification launcher for Nff747.Github.Io
+# Local verification launcher for n1khy.Github.Io
 set -euo pipefail
 
 echo "=========================================================="
-echo " Running Local Verification for Nff747.Github.Io"
+echo " Running Local Verification for n1khy.Github.Io"
 echo "=========================================================="
 
 if [ -f "tools/verify.mjs" ]; then

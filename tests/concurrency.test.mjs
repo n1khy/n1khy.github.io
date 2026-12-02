@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert';
 
-test('Nff747.Github.Io: re-entrant atomic synchronization test', async () => {
+test('n1khy.Github.Io: re-entrant atomic synchronization test', async () => {
   let lock = 0;
   async function acquireLock() {
     const start = Date.now();

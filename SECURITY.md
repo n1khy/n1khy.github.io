@@ -1,11 +1,11 @@
-# Security Architecture & Data Isolation // NFF747.GITHUB.IO
+# Security Architecture & Data Isolation // n1khy.GITHUB.IO
 **Security Policy:** Sovereign Strict Attribution & Zero Telemetry  
 **Author:** `Lunar Paradox `  
 
 ---
 
 ## 1. Threat Model & Boundaries
-`nff747.github.io` treats all external network and peripheral inputs as untrusted boundaries:
+`n1khy.github.io` treats all external network and peripheral inputs as untrusted boundaries:
 - **Zero-Server Isolation:** All cryptographic, shader, and parsing primitives operate strictly in local memory with zero unauthenticated egress sockets.
 - **Memory Zeroization:** Sensitive cryptographic keys and decrypted plaintext scratch buffers are scrubbed via volatile byte clearing (`explicit_bzero` / cryptographic memory zeroing) upon scope exit.
 - **Timing Attack Mitigation:** Core mathematical evaluations utilize constant-time branches to prevent side-channel power and timing analysis.

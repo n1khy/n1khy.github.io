@@ -1,4 +1,4 @@
-# Formal Security Model & Threat Preconditions // Nff747.Github.Io
+# Formal Security Model & Threat Preconditions // n1khy.Github.Io
 
 ## Memory Bounds Protection
 - Memory buffers undergo explicit boundary checks prior to pointer dereferencing.

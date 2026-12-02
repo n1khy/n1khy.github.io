@@ -1,5 +1,5 @@
 /**
- * Detailed configuration options for Nff747.Github.Io
+ * Detailed configuration options for n1khy.Github.Io
  */
 
 export interface ExecutionOptions {
